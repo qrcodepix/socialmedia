@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rio Mídia Social | Portfólio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .hero-gradient { background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%); }
+        .glass { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(10px); }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Navegação -->
+    <nav class="fixed w-full z-50 glass border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-blue-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                <span class="text-xl font-bold tracking-tight text-blue-900">RIO MÍDIA</span>
+            </div>
+            <div class="hidden md:flex space-x-8 font-medium text-slate-600">
+                <a href="#inicio" class="hover:text-blue-600 transition">Início</a>
+                <a href="#agencia" class="hover:text-blue-600 transition">A Agência</a>
+                <a href="#servicos" class="hover:text-blue-600 transition">Serviços</a>
+                <a href="#portfolio" class="hover:text-blue-600 transition">Cases</a>
+                <a href="#contato" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">Contato</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="pt-32 pb-20 hero-gradient text-white">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h1 class="text-5xl md:text-6xl font-extrabold leading-tight mb-6">
+                    Conectando o <span class="text-blue-200">Vale do São Francisco</span> ao Mundo Digital.
+                </h1>
+                <p class="text-lg text-blue-50 mb-8 leading-relaxed">
+                    Especialistas em gestão de redes sociais para empresas de Petrolina e Juazeiro. Transformamos a essência do Sertão em resultados reais.
+                </p>
+                <div class="flex space-x-4">
+                    <a href="#portfolio" class="bg-white text-blue-900 px-6 py-3 rounded-full font-bold hover:bg-blue-50 transition">Ver Cases</a>
+                    <a href="#servicos" class="border border-white text-white px-6 py-3 rounded-full font-bold hover:bg-white/10 transition">Nossos Serviços</a>
+                </div>
+            </div>
+            <div class="relative">
+                <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&q=80&w=800" alt="Equipe de Social Media" class="rounded-2xl shadow-2xl">
+                <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-xl shadow-lg text-slate-800 hidden md:block">
+                    <p class="font-bold text-3xl text-blue-600">+150k</p>
+                    <p class="text-sm font-medium">Engajamento mensal gerado</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- A Agência -->
+    <section id="agencia" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-slate-900 mb-4">Por que a Rio Mídia?</h2>
+                <p class="text-slate-600 max-w-2xl mx-auto italic">"Nascemos entre as águas do Velho Chico e o sol do Sertão para dar voz ao empreendedor local."</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-8 border border-slate-100 rounded-2xl bg-slate-50 hover:shadow-md transition">
+                    <h3 class="font-bold text-xl mb-3 text-blue-800">DNA Local</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Conhecemos a cultura de Petrolina. Do pôr do sol na Orla ao movimento do Bodódromo, falamos a língua do seu cliente.</p>
+                </div>
+                <div class="p-8 border border-slate-100 rounded-2xl bg-slate-50 hover:shadow-md transition">
+                    <h3 class="font-bold text-xl mb-3 text-blue-800">Foco em Agro & Comércio</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Especialistas em posicionamento digital para fazendas de frutas exportadoras e o comércio pulsante do Centro.</p>
+                </div>
+                <div class="p-8 border border-slate-100 rounded-2xl bg-slate-50 hover:shadow-md transition">
+                    <h3 class="font-bold text-xl mb-3 text-blue-800">Gestão de Tráfego</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Não apenas postamos. Criamos anúncios segmentados para atrair turistas e compradores de toda a região.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex justify-between items-end mb-12">
+                <div>
+                    <h2 class="text-3xl font-bold text-slate-900">Portfólio de Sucesso</h2>
+                    <p class="text-slate-600">Trabalhos inspirados nas belezas de Petrolina.</p>
+                </div>
+                <span class="text-blue-600 font-semibold cursor-pointer hover:underline">Ver todos os projetos →</span>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Case 1: Turismo / Orla -->
+                <div class="group overflow-hidden rounded-2xl bg-white shadow-sm hover:shadow-xl transition">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&q=80&w=800" alt="Pôr do Sol Orla Petrolina" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
+                            <button class="bg-white text-slate-900 px-4 py-2 rounded-lg font-bold">Ver Projeto</button>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center space-x-2 mb-2">
+                            <span class="text-xs font-bold text-blue-600 bg-blue-50 px-2 py-1 rounded">TURISMO</span>
+                        </div>
+                        <h4 class="text-xl font-bold mb-2">Campanha Orla de Petrolina</h4>
+                        <p class="text-slate-600 text-sm">Aumento de 40% no fluxo de turistas através de Reels virais destacando o pôr do sol e passeios de barquinha.</p>
+                    </div>
+                </div>
+
+                <!-- Case 2: Agronegócio / Fazendas -->
+                <div class="group overflow-hidden rounded-2xl bg-white shadow-sm hover:shadow-xl transition">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1530261173264-880993510e4a?auto=format&fit=crop&q=80&w=800" alt="Fazendas de Uva Petrolina" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
+                            <button class="bg-white text-slate-900 px-4 py-2 rounded-lg font-bold">Ver Projeto</button>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center space-x-2 mb-2">
+                            <span class="text-xs font-bold text-green-600 bg-green-50 px-2 py-1 rounded">AGRONEGÓCIO</span>
+                        </div>
+                        <h4 class="text-xl font-bold mb-2">Vale das Videiras</h4>
+                        <p class="text-slate-600 text-sm">Posicionamento de marca para vinícola local, focando em enoturismo e exportação de frutas.</p>
+                    </div>
+                </div>
+
+                <!-- Case 3: Gastronomia / Bodódromo -->
+                <div class="group overflow-hidden rounded-2xl bg-white shadow-sm hover:shadow-xl transition">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=800" alt="Gastronomia Bodódromo" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
+                            <button class="bg-white text-slate-900 px-4 py-2 rounded-lg font-bold">Ver Projeto</button>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center space-x-2 mb-2">
+                            <span class="text-xs font-bold text-orange-600 bg-orange-50 px-2 py-1 rounded">GASTRONOMIA</span>
+                        </div>
+                        <h4 class="text-xl font-bold mb-2">Festival do Bode</h4>
+                        <p class="text-slate-600 text-sm">Cobertura em tempo real e criação de conteúdo para o complexo gastronômico Bodódromo.</p>
+                    </div>
+                </div>
+
+                <!-- Case 4: Comércio Local -->
+                <div class="group overflow-hidden rounded-2xl bg-white shadow-sm hover:shadow-xl transition">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&q=80&w=800" alt="Comércio Petrolina Centro" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
+                            <button class="bg-white text-slate-900 px-4 py-2 rounded-lg font-bold">Ver Projeto</button>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center space-x-2 mb-2">
+                            <span class="text-xs font-bold text-purple-600 bg-purple-50 px-2 py-1 rounded">VAREJO</span>
+                        </div>
+                        <h4 class="text-xl font-bold mb-2">Moda Centro Petrolina</h4>
+                        <p class="text-slate-600 text-sm">Estratégia de tráfego pago para rede de lojas de roupas, gerando vendas diretas via WhatsApp.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Atividades / Serviços -->
+    <section id="servicos" class="py-20 bg-blue-900 text-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold mb-6">O que fazemos por você</h2>
+                    <p class="text-blue-100 mb-8">Nossa agência é full-service. Cuidamos de tudo, desde a foto do produto até a estratégia de vendas.</p>
+                    
+                    <ul class="space-y-6">
+                        <li class="flex items-start space-x-4">
+                            <div class="bg-blue-600 p-2 rounded-lg">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+                            </div>
+                            <div>
+                                <h5 class="font-bold text-lg text-white">Produção Audiovisual</h5>
+                                <p class="text-blue-200 text-sm">Captação de imagens com drone na Orla e fotografia de alta qualidade em fazendas e vinícolas.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start space-x-4">
+                            <div class="bg-blue-600 p-2 rounded-lg">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 8h10M7 12h4m1 8l-4-4H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-3l-4 4z"/></svg>
+                            </div>
+                            <div>
+                                <h5 class="font-bold text-lg text-white">Social Media & SAC 2.0</h5>
+                                <p class="text-blue-200 text-sm">Gestão completa de Instagram, TikTok e Facebook. Respondemos seus clientes com agilidade e cordialidade sertaneja.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start space-x-4">
+                            <div class="bg-blue-600 p-2 rounded-lg">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 3.055A9.001 9.001 0 1020.945 13H11V3.055z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.488 9H15V3.512A9.025 9.025 0 0120.488 9z"/></svg>
+                            </div>
+                            <div>
+                                <h5 class="font-bold text-lg text-white">Tráfego Pago (Anúncios)</h5>
+                                <p class="text-blue-200 text-sm">Colocamos sua empresa na frente das pessoas certas em Petrolina, Juazeiro e região, otimizando seu investimento.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-white/5 p-8 rounded-3xl border border-white/10">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800" alt="Análise de Dados" class="rounded-xl shadow-lg mb-6">
+                    <h3 class="text-2xl font-bold mb-4">Metodologia "Águas Limpas"</h3>
+                    <p class="text-blue-100 text-sm leading-relaxed mb-4">Transparência total em cada relatório. Mostramos exatamente para onde vai seu dinheiro e quantos novos clientes surgiram através do digital.</p>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="p-4 bg-white/10 rounded-lg">
+                            <p class="text-2xl font-bold">100%</p>
+                            <p class="text-xs text-blue-300 uppercase">Foco Regional</p>
+                        </div>
+                        <div class="p-4 bg-white/10 rounded-lg">
+                            <p class="text-2xl font-bold">24/7</p>
+                            <p class="text-xs text-blue-300 uppercase">Suporte Local</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="bg-slate-900 rounded-3xl p-12 text-white grid md:grid-cols-2 gap-12">
+                <div>
+                    <h2 class="text-4xl font-bold mb-6">Bora tomar um café na Orla?</h2>
+                    <p class="text-slate-400 mb-8 text-lg">Estamos prontos para levar sua marca para o próximo nível. Preencha o formulário e nossa equipe entrará em contato.</p>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-3">
+                            <span class="text-blue-500">📍</span>
+                            <span>Petrolina - Pernambuco, Brasil</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <span class="text-blue-500">📱</span>
+                            <span>(87) 99999-0000</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <span class="text-blue-500">📧</span>
+                            <span>contato@riomidia.com.br</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="space-y-4" onsubmit="event.preventDefault(); document.getElementById('success').classList.remove('hidden');">
+                    <input type="text" placeholder="Seu Nome" class="w-full bg-slate-800 border border-slate-700 rounded-xl px-4 py-3 focus:outline-none focus:border-blue-500 transition">
+                    <input type="email" placeholder="Seu E-mail" class="w-full bg-slate-800 border border-slate-700 rounded-xl px-4 py-3 focus:outline-none focus:border-blue-500 transition">
+                    <select class="w-full bg-slate-800 border border-slate-700 rounded-xl px-4 py-3 focus:outline-none focus:border-blue-500 transition">
+                        <option>Qual seu interesse?</option>
+                        <option>Gestão de Redes Sociais</option>
+                        <option>Tráfego Pago</option>
+                        <option>Fotos/Vídeos Institucionais</option>
+                    </select>
+                    <textarea placeholder="Fale um pouco sobre sua empresa" rows="4" class="w-full bg-slate-800 border border-slate-700 rounded-xl px-4 py-3 focus:outline-none focus:border-blue-500 transition"></textarea>
+                    <button class="w-full bg-blue-600 hover:bg-blue-700 py-4 rounded-xl font-bold transition">Enviar Proposta</button>
+                    <p id="success" class="hidden text-green-400 text-sm text-center mt-2">Mensagem enviada com sucesso! Em breve entraremos em contato.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-6 text-center text-slate-500">
+            <p class="mb-4 font-bold text-slate-800">RIO MÍDIA SOCIAL</p>
+            <p class="text-sm">© 2024 - A maior agência de social media do Vale do São Francisco. Feito com ❤️ em Petrolina.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
